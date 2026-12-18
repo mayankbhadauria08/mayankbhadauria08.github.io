@@ -33,10 +33,9 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000.
 
-## Once the site's address is known
+## Address
 
-- Change each page's `og:image` to a full address (for example `https://example.com/assets/og/home.png`). LinkedIn, WhatsApp and other apps need full addresses to show a preview image.
-- Optionally add `<meta property="og:url">` and `<link rel="canonical">` with the page's full address.
+The site is live at https://portfolio-mayank.mayankbhadauria08.workers.dev. Each page's `og:url` and `og:image` use this full address, so link previews work. If you add your own domain, change those lines to the new address.
 
 ## Search engines
 
