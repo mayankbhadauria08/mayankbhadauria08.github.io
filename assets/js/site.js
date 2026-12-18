@@ -14,6 +14,45 @@
     setTimeout(go, 1200);
   }
 
+  /* Scroll-linked motion, where the browser runs it natively (CSS scroll-driven animations).
+     Elsewhere, and for reduced motion, the simple reveals below are used instead. */
+  var sdt = !reduce && window.CSS && CSS.supports && CSS.supports('animation-timeline: view()') &&
+            CSS.supports('animation-range: entry 0% cover 50%');
+  if (sdt) {
+    doc.classList.add('sdt');
+
+    /* reading highlight: split marked paragraphs into words that darken one by one as they scroll through */
+    document.querySelectorAll('[data-hl]').forEach(function (el) {
+      el.removeAttribute('data-reveal');
+      var n = 0, walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), nodes = [];
+      while (walker.nextNode()) nodes.push(walker.currentNode);
+      nodes.forEach(function (t) {
+        var parts = t.nodeValue.split(/(\s+)/), frag = document.createDocumentFragment();
+        parts.forEach(function (w) {
+          if (!w) return;
+          if (/^\s+$/.test(w)) { frag.appendChild(document.createTextNode(w)); return; }
+          var s = document.createElement('span');
+          s.className = 'w'; s.textContent = w; s.style.setProperty('--i', n++);
+          frag.appendChild(s);
+        });
+        t.parentNode.replaceChild(frag, t);
+      });
+      el.style.setProperty('--n', Math.max(n, 1));
+    });
+
+    /* chapter index: each chapter's underline fills as that chapter is read */
+    var names = [];
+    document.querySelectorAll('.cidx a[href^="#"]').forEach(function (a) {
+      var id = a.getAttribute('href').slice(1), sec = document.getElementById(id);
+      if (!sec) return;
+      var name = '--ch-' + id;
+      sec.style.setProperty('view-timeline', name + ' block');
+      a.style.setProperty('--tl', name);
+      names.push(name);
+    });
+    if (names.length) document.body.style.setProperty('timeline-scope', names.join(', '));
+  }
+
   /* reveal on scroll */
   var targets = document.querySelectorAll('[data-reveal], .wipe, .tl, .map');
   if (reduce || !('IntersectionObserver' in window)) {
