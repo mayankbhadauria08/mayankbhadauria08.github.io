@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TypeCraft case study · Mayank Bhadauria</title>
+<meta name="description" content="How Mayank Bhadauria built TypeCraft, a touch-typing platform for India, solo from idea to paid launch in seven weeks: the gap, the Typing Coach, pricing, the back office and organic acquisition.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F2EFE8">
+<meta property="og:type" content="article">
+<meta property="og:title" content="TypeCraft · case study by Mayank Bhadauria">
+<meta property="og:description" content="A touch-typing platform for India, built solo from idea to paid launch in seven weeks.">
+<meta property="og:image" content="../assets/og/typecraft.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/inter-tight-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/site.js" defer></script>
+</head>
+<body class="case-page">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="head-in">
+    <nav aria-label="Main">
+      <a class="brand" href="../">Mayank Bhadauria</a>
+      <div class="navlinks" id="navlinks">
+        <a href="../#work" aria-current="page">Work</a><a href="../#about">About</a><a href="../#thinking">Thinking</a><a href="../#path">Path</a><a href="../#skills">Skills</a><a href="#contact">Contact</a>
+      </div>
+      <div class="navend">
+        <a class="pill" href="../assets/Mayank-Bhadauria-Resume.pdf" download><span class="lbl">Resume</span> <span aria-hidden="true">↓</span><span class="sr-only">Download resume (PDF)</span></a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- COVER -->
+<div class="wrap">
+  <div class="c-top mono"><a href="../#work">← All work</a><span>Case study 01 of 02 · EdTech</span></div>
+  <h1 class="c-title">TypeCraft</h1>
+  <p class="c-meta mono"><span>Founder &amp; Product Lead</span><span>Oct 2026 – present</span><span>New Delhi</span><span>Solo build</span><a href="https://typecrafttyping.in" target="_blank" rel="noopener">typecrafttyping.in ↗<span class="sr-only"> (opens in a new tab)</span></a></p>
+</div>
+<figure class="c-cover">
+  <img src="../assets/img/tc-hero-1200.webp" srcset="../assets/img/tc-hero-1200.webp 1200w, ../assets/img/tc-hero-2200.webp 2200w" sizes="100vw" width="2200" height="1375" alt="The TypeCraft homepage: 'Type without looking. Calmly first, then fast.' over a cream keyboard, with buttons to start lesson 1 or take a 1-minute test, and a strip listing 100 short lessons, 4 levels, 6 boss tests, 8 arcade games and 12 exam tests." fetchpriority="high">
+  <figcaption class="cap mono"><span><b>Fig. 1</b> · The live homepage</span><span>typecrafttyping.in</span></figcaption>
+</figure>
+
+<div class="wrap">
+  <div class="c-dek">
+    <span class="mono k-col" style="padding-top:12px">In one line</span>
+    <p class="lead" data-reveal>A touch-typing platform for India (course, coach, games, tests and exam practice), built solo from idea to <span>paid launch</span> in seven weeks.</p>
+    <div class="status mono" data-reveal data-d="1"><b>Live, with paid plans</b>Research · pricing · product · testing · go-live<br>Built with AI coding tools<br>Still in active development</div>
+  </div>
+
+  <div class="ledger" role="list" aria-label="TypeCraft in numbers">
+    <div role="listitem"><b>7 wks</b><span>Idea to paid launch, solo</span></div>
+    <div role="listitem"><b>12</b><span>Government exam tests, each with its own rules</span></div>
+    <div role="listitem"><b>5</b><span>Rivals benchmarked before pricing</span></div>
+    <div role="listitem"><b>₹99–399</b><span>One-time paid tiers, plus a free plan</span></div>
+    <div role="listitem"><b>32</b><span>Modules in the admin console</span></div>
+    <div role="listitem"><b>8</b><span>Skill-based typing games</span></div>
+    <div role="listitem"><b>₹0</b><span>Hosting cost, on Cloudflare</span></div>
+  </div>
+</div>
+
+<nav class="cidx" aria-label="Chapters">
+  <ol class="mono">
+    <li><a href="#gap"><b>A</b>The gap</a></li>
+    <li><a href="#coach"><b>B</b>The differentiator</a></li>
+    <li><a href="#focus"><b>C</b>Built for focus &amp; retention</a></li>
+    <li><a href="#money"><b>D</b>Monetisation</a></li>
+    <li><a href="#office"><b>E</b>Operations back office</a></li>
+    <li><a href="#arcade"><b>F</b>Arcade</a></li>
+    <li><a href="#build"><b>G</b>Build &amp; acquisition</a></li>
+  </ol>
+</nav>
+
+<!-- A · THE GAP -->
+<section class="chx" id="gap" aria-labelledby="gap-h">
+  <div class="wrap">
+    <div class="chx-head">
+      <div class="kick"><b>A · The gap</b><div class="tags"><span>Market research</span><span>Competitive analysis</span></div></div>
+      <div>
+        <h2 id="gap-h">Typing tutors teach typing. Aspirants have to <em>pass an exam</em>.</h2>
+        <div class="txt">
+          <p>Most typing tutors teach the skill: speed, accuracy, finger placement. A government aspirant is scored on more than skill. Each exam sets <b>its own time limit, Backspace rule, word limit and way of marking mistakes</b>, and these change from one exam to the next.</p>
+          <p>I went through twelve government typing tests one by one (SSC, CPCT, RRB NTPC, DSSSB and more) and found the gap: practice that looks like the real test and is marked the way the exam marks. <b>So exam practice became the opening of the product, not an add-on.</b></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="comp g12 gap-wrap">
+      <div class="gap-num" data-reveal>
+        <span class="n" aria-hidden="true">12</span>
+        <p><b>government typing tests,</b> each with its own rules and its own screen in TypeCraft.</p>
+        <ul class="mono">
+          <li>Time limit <span>set by the exam</span></li>
+          <li>Backspace <span>allowed or not</span></li>
+          <li>Word limit <span>per passage</span></li>
+          <li>Marking <span>how errors count</span></li>
+        </ul>
+      </div>
+      <figure class="fig gap-img wipe">
+        <img class="frame" src="../assets/img/tc-exam-1200.webp" srcset="../assets/img/tc-exam-1200.webp 1200w, ../assets/img/tc-exam-2000.webp 2000w" sizes="(max-width:900px) 100vw, 68vw" width="2000" height="953" alt="Exam practice on the TypeCraft homepage: 'Practise the way your exam marks you.' with a grid of exam tickets such as SSC typing test, SSC data entry, RRB NTPC, CAPF HCM, Delhi Police HCM, DSSSB LDC, MP CPCT English and UPSSSC English, each listing its time and Backspace rule." loading="lazy" decoding="async">
+        <figcaption class="cap mono"><span><b>Fig. 2</b> · Exam practice on the homepage</span><span>Each test follows its exam's rules</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- B · THE DIFFERENTIATOR -->
+<section class="band night" id="coach" aria-labelledby="coach-h">
+  <div class="wrap">
+    <div class="chx">
+      <div class="chx-head">
+        <div class="kick"><b>B · The differentiator</b><div class="tags"><span>Product strategy</span><span>Requirements</span></div></div>
+        <div>
+          <h2 id="coach-h">A coach that reads <em>every keystroke</em>.</h2>
+          <div class="txt">
+            <p>A speed test tells you how fast you are. It doesn't tell you why you're slow. The <b>Typing Coach</b> tracks every missed key, the slowest key pairs and each mistake type (adjacent, swapped, skipped), then generates targeted drills to fix them.</p>
+            <p>It is the reason to stay after the first test: practice data turns into a plan for each learner. It is also part of what the paid plans sell, since <b>the full coach comes with Pro and Premium</b>.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="comp g12 coach">
+        <div class="details">
+          <figure class="fig" data-reveal><img src="../assets/img/tc-coach-key-700.webp" width="700" height="621" alt="Typing Coach card 01, Most missed key: B. 'You miss it 47 of 294 times: 1 in 6. Your average key is 1 in 38. Left index finger. Slow down on it until you hit it 19 times in 20.'" loading="lazy" decoding="async"><figcaption class="cap mono"><b>01 · Missed keys</b><span>Which key, how often, and the finger that owns it</span></figcaption></figure>
+          <figure class="fig" data-reveal data-d="1"><img src="../assets/img/tc-coach-pair-700.webp" width="700" height="621" alt="Typing Coach card 02, Slowest letter pair: b to r. '373 ms: 1.8 times your average of 209 ms. Both letters use your left index finger: move it straight from one to the other.'" loading="lazy" decoding="async"><figcaption class="cap mono"><b>02 · Slow pairs</b><span>Time between two keys, against your own average</span></figcaption></figure>
+          <figure class="fig" data-reveal data-d="2"><img src="../assets/img/tc-coach-mistake-700.webp" width="700" height="621" alt="Typing Coach card 03, Usual mistake: Neighbouring key. '84 of your 168 mistakes: the key next to the one you meant. Keep your hands on the home row and reach without looking.'" loading="lazy" decoding="async"><figcaption class="cap mono"><b>03 · Mistake type</b><span>Adjacent, swapped or skipped, with the fix</span></figcaption></figure>
+        </div>
+        <div class="panel">
+          <figure class="fig wipe">
+            <img src="../assets/img/tc-coach-1000.webp" srcset="../assets/img/tc-coach-1000.webp 1000w, ../assets/img/tc-coach-1800.webp 1800w" sizes="(max-width:900px) 100vw, 56vw" width="1800" height="1891" alt="The full Typing Coach panel in the app: three insight cards, a keyboard heat map of weak keys, a coach exercise for b, r and neighbouring keys, the most-missed finger, a 14-day speed chart, accuracy of 96 percent and today's practice plan." loading="lazy" decoding="async">
+            <figcaption class="cap mono"><span><b>Fig. 3</b> · The Typing Coach in the app</span><span>Illustrative data</span></figcaption>
+          </figure>
+          <p class="note"><span class="chip sig mono">Illustrative data</span><span>Shown with sample practice data, loaded in a private browser session so the coach has something to read. No real learner's data appears here.</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- C · BUILT FOR FOCUS & RETENTION -->
+<section class="chx" id="focus" aria-labelledby="focus-h">
+  <div class="wrap">
+    <div class="chx-head">
+      <div class="kick"><b>C · Built for focus &amp; retention</b><div class="tags"><span>UX / UI design</span></div></div>
+      <div>
+        <h2 id="focus-h">Designed for focus. <em>Built for the long run.</em></h2>
+        <div class="txt">
+          <p>Touch typing takes weeks of daily practice, so the interface has two jobs: keep attention on the keys, and make coming back tomorrow easy. Two modes match the two stages of learning: <b>Guided Mode</b> shows on-screen hands and which finger to use; <b>Flow Mode</b>, made for focus, shows just the text to cut cognitive load.</p>
+          <p>Two themes, <b>Kraft &amp; Forest</b> (light) and <b>Slate &amp; Saffron</b> (dark), reduce eye strain over long sessions. Both follow a 60-30-10 colour ratio with a gold accent, so the primary action is the thing that stands out. <b>Progress Analytics</b> closes the loop by showing what changed, which gives learners a reason to return.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub-h">
+      <span class="mono k-col">C.1</span>
+      <div><h3>Guided Mode <span>shows the finger</span></h3><p>For learning the keys: the keyboard and on-screen hands show which finger reaches the next key, with mistakes, time, speed and accuracy around the page.</p></div>
+    </div>
+    <div class="comp g12 guided">
+      <figure class="fig wipe">
+        <img class="frame" src="../assets/img/tc-guided-1200.webp" srcset="../assets/img/tc-guided-1200.webp 1200w, ../assets/img/tc-guided-1920.webp 1920w" sizes="(max-width:900px) 100vw, 80vw" width="1920" height="948" alt="Guided Mode in the TypeCraft app: a lesson line of practice words above an on-screen keyboard with hands showing which finger to use, mistakes and time on the left, speed and accuracy on the right." loading="lazy" decoding="async">
+        <figcaption class="cap mono"><span><b>Fig. 4</b> · Guided Mode, in a lesson</span><span>Live app</span></figcaption>
+      </figure>
+      <aside data-reveal><span class="mono k-col">Design choice</span><b>Eyes on the screen</b>Looking down at the keys is the habit to break. The hands on screen give the eyes somewhere else to go.</aside>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="sub-h">
+      <span class="mono k-col">C.2</span>
+      <div><h3>Flow Mode, <span>made for focus</span></h3><p>For practice once the keys are learned: everything except the text fades away. It comes in two designs, Still Point and Lamp.</p></div>
+    </div>
+  </div>
+  <figure class="strip bleed">
+    <img src="../assets/img/tc-flow-strip-1920.webp" width="1920" height="240" alt="Flow Mode, Still Point design: a single line of practice text, 'ad a fall salad dash shall', with the cursor in the middle." loading="lazy" decoding="async">
+  </figure>
+  <div class="wrap">
+    <p class="strip-cap cap mono" id="strip-cap" style="padding-left:0;padding-right:0"><span><b>Fig. 5</b> · Still Point: the cursor holds still, the line moves through it</span><span>Live app</span></p>
+
+    <div class="comp g12 flowpair">
+      <figure class="fig still wipe">
+        <img class="frame" src="../assets/img/tc-flow-still-1200.webp" srcset="../assets/img/tc-flow-still-1200.webp 1200w, ../assets/img/tc-flow-still-1920.webp 1920w" sizes="(max-width:900px) 100vw, 56vw" width="1920" height="948" alt="The full Flow Mode screen in the Still Point design: the app's controls faded almost to nothing and one line of text in the centre." loading="lazy" decoding="async">
+        <figcaption class="cap mono"><span><b>Fig. 6</b> · Still Point, full screen</span><span>Controls fade back</span></figcaption>
+      </figure>
+      <figure class="fig lamp" data-reveal>
+        <div class="crop frame"><img src="../assets/img/tc-flow-lamp-1200.webp" srcset="../assets/img/tc-flow-lamp-1200.webp 1200w, ../assets/img/tc-flow-lamp-1920.webp 1920w" sizes="(max-width:900px) 100vw, 40vw" width="1920" height="948" alt="Flow Mode in the Lamp design: a full passage of practice text on a warm page, with nothing else competing for attention." loading="lazy" decoding="async"></div>
+        <figcaption class="cap mono"><span><b>Fig. 7</b> · Lamp: the whole passage, nothing else</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="themes">
+      <span class="mono k-col">C.3 · Themes · 60-30-10</span>
+      <div class="sw light" data-reveal>
+        <div class="bars" aria-hidden="true" style="outline:1px solid #17322E"><i style="width:60%;background:#F4EEDF"></i><i style="width:30%;background:#17322E"></i><i style="width:10%;background:#E2B65F"></i></div>
+        <h4>Kraft &amp; Forest</h4>
+        <p>Light, and the default. A kraft page and forest ink, with gold kept for the action that matters.</p>
+        <div class="hex mono"><span>#F4EEDF · 60</span><span>#17322E · 30</span><span>#E2B65F · 10</span></div>
+      </div>
+      <div class="sw dark" data-reveal data-d="1">
+        <div class="bars" aria-hidden="true" style="outline:1px solid #313A4A"><i style="width:60%;background:#0F1319"></i><i style="width:30%;background:#1C222C"></i><i style="width:10%;background:#E6A23C"></i></div>
+        <h4>Slate &amp; Saffron</h4>
+        <p>Dark, for long or late sessions. Slate surfaces, with saffron for the primary action.</p>
+        <div class="hex mono"><span>#0F1319 · 60</span><span>#1C222C · 30</span><span>#E6A23C · 10</span></div>
+      </div>
+    </div>
+
+    <div class="sub-h">
+      <span class="mono k-col">C.4</span>
+      <div><h3>Progress Analytics <span>shows what changed</span></h3><p>Speed over fourteen days, accuracy, and today's plan, so practice has a direction and improvement is visible.</p></div>
+    </div>
+    <div class="comp g12 analytics">
+      <div class="side" data-reveal>
+        <p class="q">People come back to what shows them progress.</p>
+        <p class="mono k-col" style="margin-top:18px">Retention lever · visible improvement</p>
+      </div>
+      <figure class="fig wipe">
+        <img class="frame" src="../assets/img/tc-analytics-1200.webp" srcset="../assets/img/tc-analytics-1200.webp 1200w, ../assets/img/tc-analytics-2000.webp 2000w" sizes="(max-width:900px) 100vw, 72vw" width="2000" height="1694" alt="'Every keystroke, measured.' The homepage's drawing of the coach and analytics: most missed key, slowest letter pair and usual mistake cards around a keyboard, a 14-day speed chart, accuracy, and today's plan, with which plan includes each part." loading="lazy" decoding="async">
+        <figcaption class="cap mono"><span><b>Fig. 8</b> · Coach and analytics, as the homepage explains them</span><span>Homepage</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- D · MONETISATION -->
+<section class="chx" id="money" aria-labelledby="money-h">
+  <div class="wrap">
+    <div class="chx-head">
+      <div class="kick"><b>D · Monetisation</b><div class="tags"><span>Pricing</span><span>Go-to-market</span></div></div>
+      <div>
+        <h2 id="money-h">Free to start. <em>Pay once</em>, no renewals.</h2>
+        <div class="txt">
+          <p>Before setting a price I benchmarked five rival products: how they charge, what's free and what's locked. The model that came out of it is <b>freemium with one-time tiers</b>: a useful free plan, then ₹99, ₹199 or ₹399 for one, three or six months, paid once through Razorpay. No subscriptions, no automatic renewals.</p>
+          <p>Each tier unlocks a clear next step, and three levers sit on top, aimed at free-to-paid conversion: <b>a one-day free trial</b> of Premium, <b>friend codes</b> that reward both sides, and <b>a daily taste of Pro</b> on the free plan. A separate <b>B2B line</b> sells seats to coaching institutes.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="comp prices" role="list" aria-label="TypeCraft plans">
+      <div role="listitem" data-reveal><b>₹0</b><span class="pl">Free</span><span>Free, forever. Level 1, the Daily Challenge and a taste of Pro each day.</span></div>
+      <div role="listitem" data-reveal data-d="1"><b>₹99</b><span class="pl">Starter · 1 month</span><span>Levels 1–4 and Progress Analytics.</span></div>
+      <div role="listitem" data-reveal data-d="2"><b>₹199</b><span class="pl">Pro · 3 months</span><span>The full Typing Coach, Flow Mode and all 8 arcade games.</span></div>
+      <div role="listitem" class="rec" data-reveal data-d="3"><b>₹399</b><span class="pl">Premium · 6 months</span><span>All 100 lessons, more exam passages and a daily plan. Marked Recommended.</span></div>
+    </div>
+
+    <div class="comp g12 money">
+      <div class="model">
+        <ul>
+          <li><span>Packaging</span><div>Each tier adds one clear reason to upgrade: the course, then the coach and games, then the full exam library.</div></li>
+          <li><span>Anchor</span><div>Pro works out to about ₹66 a month and Premium to about ₹67: for almost the same monthly price, Premium doubles the time and adds everything else.</div></li>
+          <li><span>Trial</span><div>Premium free for one day, once per account, with no payment details asked.</div></li>
+          <li><span>Referral</span><div>A buyer's friend code gives a friend ₹50 off Pro or Premium, and gives the buyer extra days.</div></li>
+          <li><span>B2B</span><div>Institute seats for coaching centres: a second revenue line beside individual plans.</div></li>
+        </ul>
+        <div class="inst" data-reveal><span class="mono k-col">The pricing principle</span><p>Charge once, for a stretch of practice long enough to see results.</p></div>
+      </div>
+      <figure class="fig wipe">
+        <img class="frame" src="../assets/img/tc-pricing-900.webp" srcset="../assets/img/tc-pricing-900.webp 900w, ../assets/img/tc-pricing-1600.webp 1600w" sizes="(max-width:900px) 100vw, 40vw" width="1600" height="1455" alt="The plans section of the TypeCraft homepage: 'Start free. Pay once when you're ready.' Four cards: Free ₹0, Starter ₹99 for 1 month, Pro ₹199 for 3 months, and Premium ₹399 for 6 months marked Recommended, with notes on the 1-day free trial, friend codes and a daily taste of Pro." loading="lazy" decoding="async">
+        <figcaption class="cap mono"><span><b>Fig. 9</b> · Plans on the homepage</span><span>Live site</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- E · OPERATIONS BACK OFFICE -->
+<section class="chx" id="office" aria-labelledby="office-h">
+  <div class="wrap">
+    <div class="chx-head">
+      <div class="kick"><b>E · Operations back office</b><div class="tags"><span>Process design</span><span>Payments reconciliation</span></div></div>
+      <div>
+        <h2 id="office-h">A business you can run <em>without touching code</em>.</h2>
+        <div class="txt">
+          <p>A paid product needs a back office: someone has to answer the refund request, find the failed payment, change the price. I built a <b>32-module admin console</b> so the day-to-day runs from screens, not from code: customers, orders, refunds, support and reports; email campaigns and a course editor; staff roles and permissions.</p>
+          <p>Two choices matter most for operations. <b>Pricing and plans can be edited without code</b>, so an offer can change the same day. <b>Razorpay payments reconcile automatically</b>, so each payment is matched to its order without manual checks.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="comp g12 office">
+      <figure class="fig roles wipe">
+        <img class="frame" src="../assets/img/tc-admin-roles-1200.webp" srcset="../assets/img/tc-admin-roles-1200.webp 1200w, ../assets/img/tc-admin-roles-1890.webp 1890w" sizes="(max-width:900px) 100vw, 72vw" width="1890" height="947" alt="The TypeCraft admin console home, 'What your role can do', listing permissions in groups: core operations such as customers, payments and refunds; learning operations such as editing and publishing the course; and business growth such as coupons, free trials, friend codes, sales and email campaigns." loading="lazy" decoding="async">
+        <figcaption class="cap mono"><span><b>Fig. 10</b> · Admin home: what each staff role can do</span><span>Live console</span></figcaption>
+      </figure>
+      <figure class="fig infra" data-reveal>
+        <img class="frame" src="../assets/img/tc-admin-infra-911.webp" width="911" height="941" alt="The admin sidebar with the Infrastructure group open: administrators, roles and permissions, activity logs, system health, integrations, security and settings." loading="lazy" decoding="async">
+        <figcaption class="cap mono"><span><b>Fig. 11</b> · Infrastructure group</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="groups" role="list" aria-label="Admin console groups">
+      <div role="listitem" data-reveal><b>Core operations</b><span>Customers, orders, payments, refunds and support.</span></div>
+      <div role="listitem" data-reveal data-d="1"><b>Learning operations</b><span>Course editor with drafts, publishing, exam passages and unlock rules.</span></div>
+      <div role="listitem" data-reveal data-d="2"><b>Business growth</b><span>Coupons, free trials, friend codes, sales, reports and email campaigns.</span></div>
+      <div role="listitem" data-reveal data-d="3"><b>Infrastructure</b><span>Administrators, roles and permissions, activity logs, system health, security.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- F · ARCADE -->
+<section class="chx" id="arcade" aria-labelledby="arcade-h">
+  <div class="wrap">
+    <div class="chx-head">
+      <div class="kick"><b>F · Arcade</b><div class="tags"><span>Gamification</span><span>Habit design</span></div></div>
+      <div>
+        <h2 id="arcade-h">Practice that feels like <em>play</em>.</h2>
+        <div class="txt">
+          <p>Drills fix weaknesses, but they rarely bring someone back the next day. So I built <b>8 skill-based typing games</b>, each training one thing: Word Storm trains word speed, Beat Keys an even rhythm, Safe Cracker numbers and symbols, Ghost Race beating your own best run.</p>
+          <p>The games also do packaging work. Free and Starter users get a few game runs a day; <b>all eight open with Pro</b>. Engagement and the upgrade path point the same way.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="comp g12 arcade">
+      <div class="arc-n" data-reveal><span class="n" aria-hidden="true">8</span><p><b>skill-based games,</b> each named for the one thing it trains.</p></div>
+      <figure class="fig grid-shot wipe">
+        <img class="frame" src="../assets/img/tc-arcade-1200.webp" srcset="../assets/img/tc-arcade-1200.webp 1200w, ../assets/img/tc-arcade-2256.webp 2256w" sizes="(max-width:900px) 100vw, 80vw" width="2256" height="1170" alt="The TypeCraft arcade: eight game cards (Word Storm, Beat Keys, Tug-of-War, Ghost Race, Key Pop, Word Tower, Safe Cracker and Boss Battles), each with a line on what it trains." loading="lazy" decoding="async">
+        <figcaption class="cap mono"><span><b>Fig. 12</b> · The arcade: each game names the skill it trains</span><span>Live app</span></figcaption>
+      </figure>
+      <div class="ingame" data-reveal>
+        <figure class="fig">
+          <img class="frame" src="../assets/img/tc-ghost-900.webp" srcset="../assets/img/tc-ghost-900.webp 900w, ../assets/img/tc-ghost-1600.webp 1600w" sizes="(max-width:900px) 100vw, 48vw" width="1600" height="801" alt="Ghost Race mid-game: a track in perspective with racers Pip, Rook and Vega ahead and the player's marker below, the passage being typed along the bottom, and speed and place at the top." loading="lazy" decoding="async">
+          <figcaption class="cap mono"><span><b>Fig. 13</b> · Ghost Race, mid-game</span></figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="loop">
+      <span class="mono k-col" style="padding-top:14px">The practice loop</span>
+      <div data-reveal><b>01 · Learn</b><p>Lessons and Guided Mode build the habit, level by level.</p></div>
+      <div data-reveal data-d="1"><b>02 · Measure</b><p>The Typing Coach and Progress Analytics show what's weak and what improved.</p></div>
+      <div data-reveal data-d="2"><b>03 · Play</b><p>Games and the Daily Challenge give a reason to open the app tomorrow.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- G · BUILD & ACQUISITION -->
+<section class="chx" id="build" aria-labelledby="build-h">
+  <div class="wrap">
+    <div class="chx-head">
+      <div class="kick"><b>G · Build &amp; acquisition</b><div class="tags"><span>AI-assisted development</span><span>SEO</span></div></div>
+      <div>
+        <h2 id="build-h">Built with AI. <em>Found through search.</em></h2>
+        <div class="txt">
+          <p>I built TypeCraft solo with AI coding tools, <b>Claude and ChatGPT</b>. My part was the product: the research, the requirements, the design and pricing decisions, then testing what was built until it was ready to charge for. That is how one person went from idea to paid launch in seven weeks.</p>
+          <p>Acquisition is organic by design: <b>12 exam pages</b>, typing guides and a <b>16-post blog</b> answer what aspirants already search for, such as an exam's typing-test rules. The site runs on Cloudflare at <b>zero hosting cost</b>, so there is no fixed infrastructure bill while the product finds its users.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="comp g12 build">
+      <div class="ai">
+        <figure class="fig wipe">
+          <img class="frame" src="../assets/img/tc-ai-1344.webp" width="1344" height="756" alt="AI-generated illustration: a dark desk at night with hands on a keyboard and floating screens for Claude, ChatGPT and TypeCraft, showing the product being built with both AI tools." loading="lazy" decoding="async">
+          <figcaption class="cap mono"><span><b>Fig. 14</b> · TypeCraft, built with Claude and ChatGPT</span><span>AI-generated illustration</span></figcaption>
+        </figure>
+        <div class="techs" aria-label="Tools used">
+          <span class="ai-t">Claude</span><span class="ai-t">ChatGPT</span><span>Cloudflare</span><span>Razorpay</span><span>Git &amp; GitHub</span><span>SEO</span>
+        </div>
+      </div>
+      <figure class="fig seo" data-reveal>
+        <div class="tall"><img src="../assets/img/tc-seo-800.webp" srcset="../assets/img/tc-seo-800.webp 800w, ../assets/img/tc-seo-1280.webp 1280w" sizes="(max-width:900px) 100vw, 32vw" width="1280" height="2200" alt="The SSC CHSL typing test page on TypeCraft, one of twelve exam pages, explaining the exam's typing rules and leading into practice." loading="lazy" decoding="async"></div>
+        <figcaption class="cap mono"><span><b>Fig. 15</b> · One of 12 exam pages: SSC CHSL</span><span class="hov">Hover to scroll</span></figcaption>
+      </figure>
+    </div>
+
+    <a class="next" href="../flowersandcakes/"><span class="mono">Next case study · 02 · E-commerce</span><b>FlowersAndCakes.in <i aria-hidden="true">→</i></b></a>
+  </div>
+</section>
+
+</main>
+
+<section class="cband" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <div class="row">
+      <h2 id="contact-h">Have a business problem <em>worth solving?</em></h2>
+      <div class="clinks-sm">
+        <a class="mail" href="mailto:mayankbhadauria08@gmail.com">mayankbhadauria08@gmail.com</a>
+        <p class="mono"><a href="https://www.linkedin.com/in/mayank-bhadauria08" target="_blank" rel="noopener">LinkedIn ↗<span class="sr-only"> (opens in a new tab)</span></a> · <a href="../assets/Mayank-Bhadauria-Resume.pdf" download>Resume ↓</a> · New Delhi · Available immediately</p>
+      </div>
+    </div>
+    <footer class="foot mono"><span>© 2026 Mayank Bhadauria</span><a href="#main">Back to top ↑</a></footer>
+  </div>
+</section>
+
+</body>
+</html>
