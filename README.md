@@ -1,6 +1,6 @@
 # Mayank Bhadauria · portfolio
 
-A static site: plain HTML, CSS and JavaScript, with no build step and no framework. Hosted on Cloudflare.
+A static site: plain HTML, CSS and JavaScript, with no build step and no framework. Hosted on GitHub Pages at https://mayankbhadauria08.github.io, with a copy on Cloudflare.
 
 ## Pages
 
@@ -35,11 +35,15 @@ Then open http://localhost:8000.
 
 ## Address
 
-The site is live at https://portfolio-mayank.mayankbhadauria08.workers.dev. Each page's `og:url` and `og:image` use this full address, so link previews work. If you add your own domain, change those lines to the new address.
+The site is live at https://mayankbhadauria08.github.io. GitHub Pages publishes the `main` branch from the repository root (Settings → Pages). The empty `.nojekyll` file tells GitHub to serve the files as they are, without running Jekyll.
+
+Each page's `og:url` and `og:image` use this full address, so link previews work. If you add your own domain, change those lines to the new address.
+
+GitHub Pages ignores `_headers`, `wrangler.jsonc` and `.assetsignore`; they only matter for the Cloudflare copy at https://portfolio-mayank.mayankbhadauria08.workers.dev. On GitHub Pages, the `noindex` tag in each page still asks search engines not to list the site, and `robots.txt` keeps crawlers away from the resume PDF, which can't carry that tag.
 
 ## Search engines
 
-Every page carries `<meta name="robots" content="noindex">`, and `_headers` sends `X-Robots-Tag: noindex` with every file, so search engines are asked not to list the site. Remove both to allow listing.
+Every page carries `<meta name="robots" content="noindex">`, and on Cloudflare `_headers` also sends `X-Robots-Tag: noindex` with every file, so search engines are asked not to list the site. Remove both to allow listing.
 
 ## Content notes
 
