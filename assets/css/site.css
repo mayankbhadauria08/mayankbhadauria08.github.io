@@ -207,7 +207,7 @@ em.s,.it{font-family:var(--serif);font-style:italic;font-weight:400;letter-spaci
 .flab-head .mono{text-align:right;line-height:1.9;color:var(--mute)}
 .dek{display:grid;grid-template-columns:200px 1fr 360px;gap:48px;margin-top:44px;align-items:start}
 .dek .lead{font-family:var(--serif);font-size:clamp(28px,2.8vw,40px);line-height:1.1}
-.dek .lead span{color:var(--sig);font-style:italic}
+.dek .lead>span{color:var(--sig);font-style:italic}
 .status{border:1.5px solid var(--ink);padding:18px 20px;line-height:1.75}
 .status b{display:block;font-family:var(--sans);text-transform:none;letter-spacing:-.01em;font-size:20px;font-weight:700;margin-bottom:4px}
 @media (max-width:1100px){.dek{grid-template-columns:1fr;gap:20px}}
@@ -401,7 +401,7 @@ em.s,.it{font-family:var(--serif);font-style:italic;font-weight:400;letter-spaci
 .c-cover .cap{padding:0 var(--pad)}
 .c-dek{display:grid;grid-template-columns:200px 1fr 360px;gap:48px;margin-top:56px;align-items:start}
 .c-dek .lead{font-family:var(--serif);font-size:clamp(28px,2.8vw,40px);line-height:1.1}
-.c-dek .lead span{color:var(--sig);font-style:italic}
+.c-dek .lead>span{color:var(--sig);font-style:italic}
 @media (max-width:1100px){.c-dek{grid-template-columns:1fr;gap:20px}}
 .ledger{display:grid;grid-template-columns:repeat(7,1fr);border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);margin-top:64px}
 .ledger>div{padding:20px 16px 18px 0;border-right:1px solid var(--rule);margin-right:16px}
@@ -691,3 +691,40 @@ td.no .cell{color:var(--sig-ink);font-weight:500}
 }
 @media (max-width:600px){.c-title.long{font-size:9.4vw}}
 @media (max-width:900px){.fc-cover .cap span{max-width:58%}.fc-cover .phone{bottom:-6%}}
+
+/* ============ SCROLL-LINKED MOTION ============
+   Only where the browser supports scroll-driven animations (site.js adds .sdt) and the visitor
+   hasn't asked for reduced motion. Each effect follows the scroll and reverses when scrolling back.
+   Everywhere else the simple reveals above are used. */
+@media (prefers-reduced-motion:no-preference){
+  /* screenshots grow into place: slightly smaller and rounder until they reach the middle of the screen */
+  .sdt .wipe>*{clip-path:none;transition:none}
+  .sdt .frame,.sdt .case .shot,.sdt .coach .panel img,.sdt .coach .details .fig,.sdt .about .me,
+  .sdt .pins img,.sdt .pdp .zoom .z,.sdt .build .seo .tall{
+    animation:grow linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+  .sdt .frame,.sdt .case .shot,.sdt .coach .panel img,.sdt .about .me,.sdt .pdp .zoom .z,.sdt .build .seo .tall{
+    animation:grow linear both,round linear both;animation-timeline:view(),view();animation-range:entry 0% cover 45%,entry 0% cover 45%}
+  .sdt .about .me{--fr:18px}
+  .sdt .coach .details .fig{transition:none}
+
+  /* panels: the second screenshot rises and settles level with the first */
+  .sdt [data-settle]{view-timeline:--settle block}
+  .sdt [data-rise]{animation:rise linear both;animation-timeline:--settle;animation-range:entry 10% cover 50%}
+
+  /* reading highlight: words darken one after another as the paragraph moves up the screen */
+  .sdt [data-hl]{view-timeline:--hl block}
+  .sdt [data-hl] .w{animation:hl linear both;animation-timeline:--hl;
+    animation-range:cover calc(10% + 26% * var(--i) / var(--n)) cover calc(18% + 26% * var(--i) / var(--n))}
+
+  /* chapter index: the underline under each chapter fills while that chapter is read */
+  .sdt .cidx a{position:relative}
+  .sdt .cidx a[aria-current="true"]{border-bottom-color:transparent}
+  .sdt .cidx a::after{content:"";position:absolute;left:12px;right:12px;bottom:-2px;height:2px;background:var(--sig);
+    transform-origin:left;transform:scaleX(0);animation:prog linear both;animation-timeline:var(--tl);animation-range:contain 0% contain 100%}
+}
+@keyframes grow{from{transform:scale(.94);opacity:.5}to{transform:none;opacity:1}}
+@keyframes round{from{border-radius:calc(var(--fr,var(--r)) * 2.4)}to{border-radius:var(--fr,var(--r))}}
+@keyframes rise{from{transform:translateY(72px)}to{transform:none}}
+@keyframes hl{from{opacity:.16}to{opacity:1}}
+@keyframes prog{to{transform:scaleX(1)}}
+@media (max-width:900px){@keyframes rise{from{transform:translateY(36px)}to{transform:none}}}
