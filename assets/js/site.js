@@ -66,6 +66,15 @@
     targets.forEach(function (el) { io.observe(el); });
   }
 
+  /* images: once the first screen has loaded, fetch the rest in the background,
+     so they are ready before they scroll into view (some browsers wait until the last moment) */
+  window.addEventListener('load', function () {
+    var rest = function () {
+      document.querySelectorAll('img[loading="lazy"]').forEach(function (img) { img.loading = 'eager'; });
+    };
+    if ('requestIdleCallback' in window) requestIdleCallback(rest, { timeout: 1500 }); else setTimeout(rest, 600);
+  });
+
   /* timeline: on narrow screens open at the present; swipe back for earlier years */
   var tl = document.querySelector('.tl');
   if (tl && tl.scrollWidth > tl.clientWidth + 160) tl.scrollLeft = tl.scrollWidth;
