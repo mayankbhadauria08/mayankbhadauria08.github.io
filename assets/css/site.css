@@ -672,7 +672,7 @@ td.no .cell{color:var(--sig-ink);font-weight:500}
 /* small screens: undo desktop overlaps (kept last so it wins) */
 @media (max-width:900px){
   .money .fig,.pdp .zoom{margin-top:28px}
-  .pair{grid-template-columns:1fr}
+  .pair{grid-template-columns:minmax(0,1fr)}
   .flowpair .lamp .crop{aspect-ratio:4/3}
   .arcade .arc-n{margin-bottom:20px}
   .arcade .arc-n .n{font-size:110px}
