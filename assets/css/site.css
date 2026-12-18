@@ -144,6 +144,9 @@ em.s,.it{font-family:var(--serif);font-style:italic;font-weight:400;letter-spaci
 .about .body p{font-size:19px;line-height:1.6;color:var(--ink2);margin-bottom:18px}
 .about .body p b{color:var(--ink);font-weight:600}
 .about .body .pull{font-family:var(--serif);font-size:clamp(26px,2.4vw,34px);color:var(--ink);line-height:1.15;border-left:2px solid var(--sig);padding-left:24px;align-self:start}
+.about .side{display:flex;flex-direction:column;gap:36px;align-self:start}
+.about .me{width:min(100%,300px);aspect-ratio:4/5;background:#d9d3c7;overflow:hidden}
+.about .me img{width:100%;height:100%;object-fit:cover;display:block}
 .chap{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:1.5px solid var(--ink)}
 .chap>div{padding:22px 28px 0 0;border-right:1px solid var(--rule);margin-right:28px}
 .chap>div:last-child{border:0;margin:0}
@@ -154,6 +157,8 @@ em.s,.it{font-family:var(--serif);font-style:italic;font-weight:400;letter-spaci
   .about .body{grid-template-columns:1fr;gap:0}
   .about .body>.mono{margin-bottom:16px}
   .about .pull{margin-top:12px}
+  .about .side{margin-top:20px;gap:28px}
+  .about .me{width:min(100%,260px)}
   .chap{grid-template-columns:1fr 1fr;gap:0}
   .chap>div{margin:0;padding:22px 20px 26px 0;border-right:0;border-bottom:1px solid var(--rule)}
 }
